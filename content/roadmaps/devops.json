@@ -1,0 +1,71 @@
+{
+  "$schema": "../../src/validation/schema.ts",
+  "id": "devops",
+  "title": "DevOps Engineer Roadmap",
+  "description": "Step-by-step path to becoming a DevOps and Platform Engineer, covering Linux fundamentals, scripting, Cloud Providers, Docker, Kubernetes, CI/CD, and Observability.",
+  "difficulty": "Advanced",
+  "duration": "10-14 Months",
+  "levels": [
+    {
+      "id": "lvl-1",
+      "title": "Level 1 - Core Foundation",
+      "order": 1,
+      "topics": [
+        { "id": "linux", "title": "Linux & OS Concepts", "difficulty": "Intermediate" },
+        { "id": "networking", "title": "Networking & DNS", "difficulty": "Intermediate" },
+        { "id": "scripting-languages", "title": "Scripting (Bash, Python)", "difficulty": "Beginner" },
+        { "id": "git", "title": "Git & GitOps Foundation", "difficulty": "Beginner" }
+      ]
+    },
+    {
+      "id": "lvl-2",
+      "title": "Level 2 - Infrastructure as Code",
+      "order": 2,
+      "topics": [
+        { "id": "terraform", "title": "Terraform (IaC)", "difficulty": "Intermediate" },
+        { "id": "configuration-management", "title": "Ansible Configuration Management", "difficulty": "Intermediate" },
+        { "id": "cloud-providers", "title": "Cloud Providers (AWS, GCP)", "difficulty": "Intermediate" }
+      ]
+    },
+    {
+      "id": "lvl-3",
+      "title": "Level 3 - Containerization & Orchestration",
+      "order": 3,
+      "topics": [
+        { "id": "docker", "title": "Docker Containers", "difficulty": "Intermediate" },
+        { "id": "kubernetes", "title": "Kubernetes Orchestration", "difficulty": "Advanced" },
+        { "id": "helm-charts", "title": "Helm Package Manager", "difficulty": "Advanced" }
+      ]
+    },
+    {
+      "id": "lvl-4",
+      "title": "Level 4 - CI/CD Pipeline Automation",
+      "order": 4,
+      "topics": [
+        { "id": "github-actions-cicd", "title": "GitHub Actions & CI Tools", "difficulty": "Intermediate" },
+        { "id": "argocd", "title": "GitOps with ArgoCD", "difficulty": "Advanced" },
+        { "id": "artifact-registries", "title": "Container Registries & Artifacts", "difficulty": "Beginner" }
+      ]
+    },
+    {
+      "id": "lvl-5",
+      "title": "Level 5 - Monitoring & Observability",
+      "order": 5,
+      "topics": [
+        { "id": "prometheus", "title": "Prometheus Metrics", "difficulty": "Advanced" },
+        { "id": "grafana", "title": "Grafana Dashboards", "difficulty": "Intermediate" },
+        { "id": "elk-loki-logging", "title": "Log Aggregation (Loki, ELK)", "difficulty": "Advanced" }
+      ]
+    },
+    {
+      "id": "lvl-6",
+      "title": "Level 6 - Reliability & DevSecOps",
+      "order": 6,
+      "topics": [
+        { "id": "devsecops-security", "title": "DevSecOps & Container Security", "difficulty": "Advanced" },
+        { "id": "sre-principles", "title": "SRE Principles (SLOs, Error Budgets)", "difficulty": "Advanced" },
+        { "id": "disaster-recovery", "title": "Backup & Disaster Recovery", "difficulty": "Advanced" }
+      ]
+    }
+  ]
+}

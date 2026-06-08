@@ -1,0 +1,71 @@
+{
+  "$schema": "../../src/validation/schema.ts",
+  "id": "frontend",
+  "title": "Frontend Developer Roadmap",
+  "description": "Step-by-step path to becoming a modern Frontend Engineer, covering HTML, CSS, JavaScript, React, Next.js, styling frameworks, testing, performance, and user experience paradigms.",
+  "difficulty": "Beginner",
+  "duration": "6-9 Months",
+  "levels": [
+    {
+      "id": "lvl-1",
+      "title": "Level 1 - Web Foundation",
+      "order": 1,
+      "topics": [
+        { "id": "html-css", "title": "HTML & CSS Basics", "difficulty": "Beginner" },
+        { "id": "javascript", "title": "JavaScript Language", "difficulty": "Beginner" },
+        { "id": "git", "title": "Git & Collaboration", "difficulty": "Beginner" },
+        { "id": "npm-package-managers", "title": "Package Managers & Tooling", "difficulty": "Beginner" }
+      ]
+    },
+    {
+      "id": "lvl-2",
+      "title": "Level 2 - Modern UI Development",
+      "order": 2,
+      "topics": [
+        { "id": "react", "title": "React.js Framework", "difficulty": "Intermediate" },
+        { "id": "tailwind-css", "title": "Tailwind CSS & Styling", "difficulty": "Beginner" },
+        { "id": "typescript-frontend", "title": "TypeScript for Frontend", "difficulty": "Intermediate" },
+        { "id": "responsive-design", "title": "Responsive Layouts & UX", "difficulty": "Beginner" }
+      ]
+    },
+    {
+      "id": "lvl-3",
+      "title": "Level 3 - Enterprise Frontend",
+      "order": 3,
+      "topics": [
+        { "id": "nextjs", "title": "Next.js & Server Components", "difficulty": "Advanced" },
+        { "id": "state-management", "title": "State Management (Zustand/Redux)", "difficulty": "Intermediate" },
+        { "id": "apis-integration", "title": "API Integrations & REST/GraphQL", "difficulty": "Intermediate" }
+      ]
+    },
+    {
+      "id": "lvl-4",
+      "title": "Level 4 - Quality & Engineering",
+      "order": 4,
+      "topics": [
+        { "id": "testing-frontend", "title": "Unit & E2E Testing (Jest, Playwright)", "difficulty": "Advanced" },
+        { "id": "bundlers-vite", "title": "Vite, Webpack & Compilers", "difficulty": "Advanced" },
+        { "id": "ci-cd-deployment", "title": "CI/CD & Edge Deployment", "difficulty": "Intermediate" }
+      ]
+    },
+    {
+      "id": "lvl-5",
+      "title": "Level 5 - Performance & Architecture",
+      "order": 5,
+      "topics": [
+        { "id": "frontend-performance", "title": "Web Vitals & Performance Optimization", "difficulty": "Advanced" },
+        { "id": "design-systems", "title": "Design Systems & Component Libraries", "difficulty": "Advanced" },
+        { "id": "rendering-patterns", "title": "Rendering Patterns (SSG, SSR, ISR)", "difficulty": "Expert" }
+      ]
+    },
+    {
+      "id": "lvl-6",
+      "title": "Level 6 - Product Engineering",
+      "order": 6,
+      "topics": [
+        { "id": "product-thinking", "title": "Product Thinking", "difficulty": "Intermediate" },
+        { "id": "web-analytics", "title": "Web Analytics & User Metrics", "difficulty": "Intermediate" }
+      ]
+    }
+  ]
+}

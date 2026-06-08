@@ -1,0 +1,69 @@
+{
+  "$schema": "../../src/validation/schema.ts",
+  "id": "java-backend",
+  "title": "Java Backend Developer Roadmap",
+  "description": "Step-by-step guide to becoming a modern Java Backend Developer, mastering Spring Boot, relational and NoSQL databases, system architecture, and product engineering concepts.",
+  "difficulty": "Intermediate",
+  "duration": "8-12 Months",
+  "levels": [
+    {
+      "id": "lvl-1",
+      "title": "Level 1 - Foundation",
+      "order": 1,
+      "topics": [
+        { "id": "monolithic-architecture", "title": "Monolithic Architecture", "difficulty": "Beginner" },
+        { "id": "backend-developer", "title": "Backend Developer", "difficulty": "Beginner" },
+        { "id": "dsa-networking", "title": "DSA & Networking", "difficulty": "Beginner" },
+        { "id": "java", "title": "Java Programming", "difficulty": "Beginner" },
+        { "id": "development-tools", "title": "Development & Tools", "difficulty": "Beginner" },
+        { "id": "database", "title": "Database", "difficulty": "Beginner" },
+        { "id": "spring-boot", "title": "Spring Boot", "difficulty": "Intermediate" },
+        { "id": "lld", "title": "LLD", "difficulty": "Intermediate" },
+        { "id": "cloud-deployment", "title": "Cloud & Depolyment", "difficulty": "Intermediate" }
+      ]
+    },
+    {
+      "id": "lvl-2",
+      "title": "Level 2 - Backend Development",
+      "order": 2,
+      "topics": [
+        { "id": "spring", "title": "Spring Framework", "difficulty": "Intermediate" },
+        { "id": "spring-boot", "title": "Spring Boot", "difficulty": "Intermediate" },
+        { "id": "rest-api", "title": "REST API Design", "difficulty": "Intermediate" },
+        { "id": "jpa-hibernate", "title": "JPA & Hibernate", "difficulty": "Intermediate" },
+        { "id": "security", "title": "Spring Security & OAuth", "difficulty": "Advanced" }
+      ]
+    },
+    {
+      "id": "lvl-3",
+      "title": "Level 3 - Production Engineering",
+      "order": 3,
+      "topics": [
+        { "id": "redis", "title": "Caching & Redis", "difficulty": "Intermediate" },
+        { "id": "kafka", "title": "Event Streaming & Kafka", "difficulty": "Advanced" },
+        { "id": "docker", "title": "Containers & Docker", "difficulty": "Intermediate" },
+        { "id": "monitoring", "title": "Monitoring & Observability", "difficulty": "Advanced" }
+      ]
+    },
+    {
+      "id": "lvl-4",
+      "title": "Level 4 - Architecture",
+      "order": 4,
+      "topics": [
+        { "id": "system-design", "title": "System Design Principles", "difficulty": "Advanced" },
+        { "id": "microservices", "title": "Microservices Architecture", "difficulty": "Advanced" },
+        { "id": "kubernetes", "title": "Orchestration & Kubernetes", "difficulty": "Expert" }
+      ]
+    },
+    {
+      "id": "lvl-5",
+      "title": "Level 5 - Product Engineering",
+      "order": 5,
+      "topics": [
+        { "id": "product-thinking", "title": "Product Thinking", "difficulty": "Intermediate" },
+        { "id": "user-research", "title": "User Metrics & Feedback", "difficulty": "Intermediate" },
+        { "id": "business-fundamentals", "title": "Business & Growth Metrics", "difficulty": "Intermediate" }
+      ]
+    }
+  ]
+}
